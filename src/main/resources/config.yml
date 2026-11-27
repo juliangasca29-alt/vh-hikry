@@ -1,0 +1,25 @@
+# Activa o desactiva la mecánica.
+activo: true
+
+# Nivel máximo que puede alcanzar un encantamiento.
+# El juego no admite niveles superiores a 255, así que ese es el límite real.
+nivel-maximo: 255
+
+# true = también pueden salir maldiciones (ligadura, desaparición).
+incluir-maldiciones: false
+
+# false = no se agregan encantamientos incompatibles con los que el objeto ya tiene
+# (por ejemplo Filo y Aniquilación de artrópodos). true = se permite cualquier combinación.
+permitir-conflictos: false
+
+# true = en modo creativo no se agregan encantamientos.
+ignorar-creativo: true
+
+# Muestra en la barra de acción qué encantamiento se agregó.
+mostrar-mensaje: true
+
+# Ticks mínimos entre encantamientos de armadura para un mismo jugador (20 ticks = 1 s).
+cooldown-armadura-ticks: 10
+
+# Encantamientos que nunca se agregan, por ejemplo: ["minecraft:mending", "minecraft:thorns"]
+encantamientos-desactivados: []

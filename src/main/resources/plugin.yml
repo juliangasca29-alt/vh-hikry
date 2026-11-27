@@ -1,0 +1,18 @@
+name: EncantamientosInfinitos
+version: '1.0.0'
+main: dev.encantamientos.EncantamientosPlugin
+api-version: '26.3'
+description: Las herramientas y armaduras ganan un encantamiento aleatorio cada vez que se usan, sin límite de nivel.
+commands:
+  encantamientos:
+    description: Controla el plugin de encantamientos por uso
+    usage: /<command> [estado|activar|desactivar|recargar]
+    aliases: [ench]
+    permission: encantamientos.admin
+permissions:
+  encantamientos.admin:
+    description: Permite usar el comando del plugin
+    default: op
+  encantamientos.usar:
+    description: La mecánica se aplica a los objetos de este jugador
+    default: true
